@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "apis": [
+    {
+      "identifier": "developer-sankhya",
+      "source": "@developer-sankhya/v2.0#jva422zmj73e8hl",
+      "integrity": "sha512-jHZff/Y7jBCCeoFGyw4QScQjMp5gu4bJaeq5oARgaT44ms3oGys9/9y8PVHSuM/52wC1YRJP0/bB8IoZaDni3g==",
+      "installerVersion": "6.1.3"
+    }
+  ]
+}
